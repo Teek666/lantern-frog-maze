@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Frog — The Shifting Maze</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage">
+  <section id="world-wrap">
+    <canvas id="world" width="880" height="800"></canvas>
+    <div id="banner" hidden></div>
+  </section>
+  <aside id="panel">
+    <h1>Lantern Frog</h1>
+    <p class="sub">The Shifting Maze</p>
+    <div class="stats">
+      <div><span>Level</span><strong id="stat-level">1</strong></div>
+      <div><span>Time</span><strong id="stat-time">0:00</strong></div>
+      <div><span>Steps</span><strong id="stat-steps">0</strong></div>
+      <div><span>Score</span><strong id="stat-score">0</strong></div>
+    </div>
+    <label class="oil-label">Lantern oil <span id="oil-pct">100%</span></label>
+    <div id="oil-bar"><div id="oil-fill"></div></div>
+    <div class="tools">
+      <div id="tool-keys">🗝 Keys <strong>0</strong></div>
+      <div id="tool-chalk">✎ Chalk <strong>6</strong></div>
+      <div id="tool-thread">🧵 Thread <strong>3</strong></div>
+    </div>
+    <h2>Map — fills as you explore</h2>
+    <canvas id="minimap" width="336" height="216"></canvas>
+    <p id="objective">Find the golden door. Watch your oil.</p>
+    <div class="buttons">
+      <button id="btn-thread" type="button">🧵 Use thread (F)</button>
+      <button id="btn-chalk" type="button">✎ Chalk mark (Space)</button>
+      <button id="btn-restart" type="button">↻ Restart level (R)</button>
+      <button id="btn-sound" type="button">🔊 Sound on</button>
+    </div>
+    <p class="controls">Move: WASD / arrows, or click a corridor.<br>
+    Wrong turns burn oil; flasks refill it, keys open gates.</p>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
